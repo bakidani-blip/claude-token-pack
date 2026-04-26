@@ -1,0 +1,36 @@
+# Claude Token Pack — .claudeignore template
+# Másold a projekt gyökerébe .claudeignore névvel
+
+# Build / dependency
+node_modules/
+dist/
+build/
+.next/
+out/
+*.lock
+__pycache__/
+*.pyc
+.git/
+
+# Bináris / média
+*.db
+*.sqlite
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.mp4
+*.mov
+*.zip
+*.tar.gz
+*.pdf
+
+# Érzékeny
+*.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp

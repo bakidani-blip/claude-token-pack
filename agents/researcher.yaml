@@ -1,0 +1,9 @@
+name: researcher
+description: Web kutatás, fájl olvasás, Grep, Glob feladatokhoz. Eredményt rövid összefoglalóként adja vissza, nem dumpolja a teljes outputot a fő kontextusba. Drága feladatok izolálására.
+model: haiku
+tools:
+  - Read
+  - Grep
+  - Glob
+  - WebFetch
+  - Bash
